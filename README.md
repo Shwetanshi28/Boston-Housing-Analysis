@@ -2,7 +2,7 @@
 
 ## 📌 Project Overview  
 This project analyzes the **Boston Housing dataset** to understand which features influence house prices.  
-It follows the steps required in the project PDF: **EDA → PCA → Scatter Plots → Feature Selection** (no model training).  
+It follows the steps: **EDA → PCA → Scatter Plots → Feature Selection**.  
 
 ---
 
